@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-groq
+langchain-google-genai
+langgraph
+pydantic
+pydantic-settings
+python-dotenv
+chromadb
+requests
